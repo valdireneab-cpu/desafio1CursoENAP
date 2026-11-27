@@ -27,5 +27,5 @@ fig2 = px.pie(df_filtro, values= 'people_fully_vaccinated',
                names = 'location', title = 'Total de Vacinações por Data e Países')
 fig2.show()
 
-st.ploty_chart(fig1, use_container_width=True)
-st.ploty_chart(fig2, use_container_width=True)
+st.plotly_chart(fig1, use_container_width=True)
+st.plotly_chart(fig2, use_container_width=True)
