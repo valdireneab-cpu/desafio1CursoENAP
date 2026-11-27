@@ -5,7 +5,7 @@ import streamlit as st
 
 st.set_page_config(page_title='DashVacina', layout='wide')
 
-df=pd.read_csv('/content/vacinacao_corrigido.csv')
+df=pd.read_csv('vacinacao_corrigido.csv')
 
 st.title('Um DASHVACINA: um Dashboard sobre dados de Vacinação')
 
